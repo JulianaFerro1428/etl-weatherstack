@@ -1,0 +1,41 @@
+[
+  {
+    "ciudad": "Bogota",
+    "pais": "Colombia",
+    "latitud": "4.600",
+    "longitud": "-74.083",
+    "temperatura": 11,
+    "sensacion_termica": 11,
+    "humedad": 100,
+    "velocidad_viento": 4,
+    "descripcion": "Partly cloudy",
+    "fecha_extraccion": "2026-02-12T08:10:30.914726",
+    "codigo_tiempo": 116
+  },
+  {
+    "ciudad": "Cali",
+    "pais": "Colombia",
+    "latitud": "3.437",
+    "longitud": "-76.523",
+    "temperatura": 20,
+    "sensacion_termica": 20,
+    "humedad": 94,
+    "velocidad_viento": 4,
+    "descripcion": "Partly cloudy",
+    "fecha_extraccion": "2026-02-12T08:10:32.005909",
+    "codigo_tiempo": 116
+  },
+  {
+    "ciudad": "Cartagena",
+    "pais": "Colombia",
+    "latitud": "10.400",
+    "longitud": "-75.514",
+    "temperatura": 26,
+    "sensacion_termica": 28,
+    "humedad": 84,
+    "velocidad_viento": 10,
+    "descripcion": "Sunny",
+    "fecha_extraccion": "2026-02-12T08:10:32.484444",
+    "codigo_tiempo": 113
+  }
+]

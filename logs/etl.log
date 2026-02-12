@@ -1,0 +1,8 @@
+2026-02-12 08:10:29,997 - INFO - Iniciando extracción para 5 ciudades...
+2026-02-12 08:10:30,912 - INFO - ✅ Datos extraídos para Bogota
+2026-02-12 08:10:31,474 - ERROR - ❌ Error extrayendo datos para Medellin: 429 Client Error: Too Many Requests for url: https://api.weatherstack.com/current?access_key=172305cb020979a67cce647579587902&query=Medellin
+2026-02-12 08:10:32,004 - INFO - ✅ Datos extraídos para Cali
+2026-02-12 08:10:31,746 - ERROR - ❌ Error extrayendo datos para Barranquilla: 429 Client Error: Too Many Requests for url: https://api.weatherstack.com/current?access_key=172305cb020979a67cce647579587902&query=Barranquilla
+2026-02-12 08:10:32,483 - INFO - ✅ Datos extraídos para Cartagena
+2026-02-12 08:10:32,485 - INFO - 📁 Datos guardados en data/clima_raw.json
+2026-02-12 08:10:32,489 - INFO - 📁 Datos guardados en data/clima.csv
